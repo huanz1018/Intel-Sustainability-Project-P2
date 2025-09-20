@@ -4,6 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Intel: Sustainability Through the Ages</title>
+  <!-- Regular Bootstrap CSS (will be switched dynamically) -->
+  <link id="bootstrap-css" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -13,7 +15,7 @@
     <div class="nav-left">
       <!-- Intel logo as home button -->
       <a href="#" class="nav-logo-link" title="Go to Home">
-        <img src="img/intel-header-logo.svg" alt="Intel Logo" class="nav-logo" />
+        <img src="img/intel-header-logo.svg" alt="Intel Corporation logo - navigate to homepage" class="nav-logo" />
       </a>
       <!-- Navigation menu items -->
       <ul class="nav-menu">
@@ -86,7 +88,7 @@
       <!-- Card 1: 1968 -->
       <div class="timeline-card">
         <div class="card-front">
-          <img src="img/1.jpg" alt="Intel Founded" class="card-img" />
+          <img src="img/1.jpg" alt="Intel Corporation logo with founding year 1968, showing the beginning of the company's technological innovation journey" class="card-img" />
           <h2>1968</h2>
           <h3>Intel Founded</h3>
         </div>
@@ -104,7 +106,7 @@
       <!-- Card 2: 1971 -->
       <div class="timeline-card">
         <div class="card-front">
-          <img src="img/2.jpg" alt="First Microprocessor" class="card-img" />
+          <img src="img/2.jpg" alt="Intel 4004 microprocessor chip from 1971, the world's first commercial microprocessor that revolutionized computing" class="card-img" />
           <h2>1971</h2>
           <h3>First Microprocessor</h3>
         </div>
@@ -122,7 +124,7 @@
       <!-- Card 3: 1978 -->
       <div class="timeline-card">
         <div class="card-front">
-          <img src="img/3.jpg" alt="8086 Processor" class="card-img" />
+          <img src="img/3.jpg" alt="Intel 8086 processor from 1978, establishing the x86 architecture that powers modern PCs and servers" class="card-img" />
           <h2>1978</h2>
           <h3>8086 Processor</h3>
         </div>
@@ -139,7 +141,7 @@
       <!-- Card 4: 1985 -->
       <div class="timeline-card">
         <div class="card-front">
-          <img src="img/4.jpg" alt="386 Processor" class="card-img" />
+          <img src="img/4.jpg" alt="Intel 386 processor from 1985, featuring 32-bit architecture that enabled advanced multitasking in personal computers" class="card-img" />
           <h2>1985</h2>
           <h3>386 Processor</h3>
         </div>
@@ -157,7 +159,7 @@
       <!-- Card 5: 2006 -->
       <div class="timeline-card">
         <div class="card-front">
-          <img src="img/5.jpg" alt="Peak GHG Emissions" class="card-img" />
+          <img src="img/5.jpg" alt="Graph showing Intel's peak greenhouse gas emissions in 2006, marking the turning point for environmental sustainability efforts" class="card-img" />
           <h2>2006</h2>
           <h3>Peak GHG Emissions</h3>
         </div>
@@ -176,7 +178,7 @@
       <!-- Card 6: 2020 -->
       <div class="timeline-card">
         <div class="card-front">
-          <img src="img/6.png" alt="RISE Strategy" class="card-img" />
+          <img src="img/6.png" alt="Intel RISE strategy logo from 2020, representing Responsible, Inclusive, Sustainable, and Enabling corporate goals" class="card-img" />
           <h2>2020</h2>
           <h3>RISE Strategy</h3>
         </div>
@@ -194,7 +196,7 @@
       <!-- Card 7: 2022 -->
       <div class="timeline-card">
         <div class="card-front">
-          <img src="img/7.webp" alt="Net-Zero By 2040" class="card-img" />
+          <img src="img/7.webp" alt="Net-zero greenhouse gas emissions commitment visual from 2022, showing Intel's path to carbon neutrality by 2040" class="card-img" />
           <h2>2022</h2>
           <h3>Net-Zero By 2040</h3>
         </div>
@@ -212,7 +214,7 @@
       <!-- Card 8: 2023 -->
       <div class="timeline-card">
         <div class="card-front">
-          <img src="img/8.webp" alt="Renewable Electricity" class="card-img" />
+          <img src="img/8.webp" alt="Renewable energy sources including solar panels and wind turbines, representing Intel's 99% renewable electricity achievement in 2023" class="card-img" />
           <h2>2023</h2>
           <h3>Renewable Electricity</h3>
         </div>
@@ -230,7 +232,7 @@
       <!-- Card 9: 2024 -->
       <div class="timeline-card">
         <div class="card-front">
-          <img src="img/9.jpg" alt="Sustainability Summit" class="card-img" />
+          <img src="img/9.jpg" alt="Intel Sustainability Summit 2024 conference room with industry leaders collaborating on sustainable semiconductor manufacturing" class="card-img" />
           <h2>2024</h2>
           <h3>Sustainability Summit</h3>
         </div>
@@ -248,7 +250,610 @@
   </section>
   <p class="timeline-instruction">Scroll to view timeline | Hover over cards to learn more!</p>
 
+  <!-- Three-Column Sustainability Pillars Section -->
+  <section class="sustainability-pillars">
+    <div class="container">
+      <!-- Three Pillars in One Row - Centered with Smaller Columns -->
+      <div class="row justify-content-center gx-2">
+        <!-- Column 1: Environmental Impact -->
+        <div class="col-xl-3 col-lg-3 col-md-4 col-sm-4 col-4">
+          <div class="pillar-card">
+            <div class="pillar-card-content">
+              <div class="pillar-icon">
+                <span class="icon-placeholder">🌱</span>
+              </div>
+              <h3 class="pillar-title">Environmental Impact</h3>
+              <p class="pillar-description">
+                Reducing our carbon footprint through innovative manufacturing processes, 
+                renewable energy adoption, and sustainable material sourcing across all operations.
+              </p>
+              <ul class="pillar-features">
+                <li>✓ Carbon Neutral Goals</li>
+                <li>✓ Renewable Energy</li>
+                <li>✓ Waste Reduction</li>
+              </ul>
+            </div>
+            <a href="#environmental-impact" class="pillar-learn-more">Learn More</a>
+          </div>
+        </div>
+
+        <!-- Column 2: Innovation & Technology -->
+        <div class="col-xl-3 col-lg-3 col-md-4 col-sm-4 col-4">
+          <div class="pillar-card">
+            <div class="pillar-card-content">
+              <div class="pillar-icon">
+                <span class="icon-placeholder">💻</span>
+              </div>
+              <h3 class="pillar-title">Innovation & Technology</h3>
+              <p class="pillar-description">
+                Developing energy-efficient processors and technologies that enable sustainable 
+                computing solutions while maintaining peak performance standards.
+              </p>
+              <ul class="pillar-features">
+                <li>✓ Energy Efficiency</li>
+                <li>✓ Green Computing</li>
+                <li>✓ Smart Solutions</li>
+              </ul>
+            </div>
+            <a href="#innovation-technology" class="pillar-learn-more">Learn More</a>
+          </div>
+        </div>
+
+        <!-- Column 3: Community & Partnership -->
+        <div class="col-xl-3 col-lg-3 col-md-4 col-sm-4 col-4">
+          <div class="pillar-card">
+            <div class="pillar-card-content">
+              <div class="pillar-icon">
+                <span class="icon-placeholder">🤝</span>
+              </div>
+              <h3 class="pillar-title">Community & Partnership</h3>
+              <p class="pillar-description">
+                Building partnerships with communities, suppliers, and organizations to create 
+                a sustainable ecosystem that benefits everyone in our value chain.
+              </p>
+              <ul class="pillar-features">
+                <li>✓ Local Communities</li>
+                <li>✓ Supply Chain Ethics</li>
+                <li>✓ Global Partnerships</li>
+              </ul>
+            </div>
+            <a href="#community-partnership" class="pillar-learn-more">Learn More</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Call to Action -->
+      <div class="row mt-5">
+        <div class="col-12 text-center">
+          <button class="cta-button">Learn More About Our Initiatives</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter Subscription Form Section -->
+  <section class="newsletter-section">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8 col-md-10 col-12">
+          <div class="newsletter-form-card">
+            <!-- Form Header -->
+            <div class="text-center mb-4">
+              <h3 class="newsletter-title">Stay Updated on Intel's Sustainability Journey</h3>
+              <p class="newsletter-subtitle">
+                Subscribe to our newsletter and be the first to know about our latest environmental initiatives, 
+                technological breakthroughs, and sustainability milestones.
+              </p>
+            </div>
+
+            <!-- Bootstrap Form -->
+            <form class="newsletter-form" id="newsletterForm">
+              <div class="row g-3">
+                <!-- First Name -->
+                <div class="col-md-6">
+                  <label for="firstName" class="form-label">First Name</label>
+                  <input 
+                    type="text" 
+                    class="form-control" 
+                    id="firstName" 
+                    name="firstName"
+                    placeholder="Enter your first name"
+                    required
+                  >
+                  <div class="invalid-feedback">
+                    Please provide your first name.
+                  </div>
+                </div>
+
+                <!-- Last Name -->
+                <div class="col-md-6">
+                  <label for="lastName" class="form-label">Last Name</label>
+                  <input 
+                    type="text" 
+                    class="form-control" 
+                    id="lastName" 
+                    name="lastName"
+                    placeholder="Enter your last name"
+                    required
+                  >
+                  <div class="invalid-feedback">
+                    Please provide your last name.
+                  </div>
+                </div>
+
+                <!-- Email Address -->
+                <div class="col-12">
+                  <label for="email" class="form-label">Email Address</label>
+                  <input 
+                    type="email" 
+                    class="form-control" 
+                    id="email" 
+                    name="email"
+                    placeholder="Enter your email address"
+                    required
+                  >
+                  <div class="invalid-feedback">
+                    Please provide a valid email address.
+                  </div>
+                </div>
+
+                <!-- Interest Areas -->
+                <div class="col-12">
+                  <label class="form-label">Areas of Interest (optional)</label>
+                  <div class="interest-checkboxes">
+                    <div class="form-check form-check-inline">
+                      <input class="form-check-input" type="checkbox" id="environmental" name="interests" value="environmental">
+                      <label class="form-check-label" for="environmental">
+                        Environmental Impact
+                      </label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                      <input class="form-check-input" type="checkbox" id="innovation" name="interests" value="innovation">
+                      <label class="form-check-label" for="innovation">
+                        Innovation & Technology
+                      </label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                      <input class="form-check-input" type="checkbox" id="community" name="interests" value="community">
+                      <label class="form-check-label" for="community">
+                        Community & Partnership
+                      </label>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Newsletter Frequency -->
+                <div class="col-12">
+                  <label for="frequency" class="form-label">Newsletter Frequency</label>
+                  <select class="form-select" id="frequency" name="frequency" required>
+                    <option value="">Choose frequency...</option>
+                    <option value="weekly">Weekly Updates</option>
+                    <option value="monthly">Monthly Newsletter</option>
+                    <option value="quarterly">Quarterly Reports</option>
+                  </select>
+                  <div class="invalid-feedback">
+                    Please select a newsletter frequency.
+                  </div>
+                </div>
+
+                <!-- Privacy Agreement -->
+                <div class="col-12">
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="privacy" name="privacy" required>
+                    <label class="form-check-label" for="privacy">
+                      I agree to Intel's <a href="#" class="text-primary">Privacy Policy</a> and consent to receiving marketing communications.
+                    </label>
+                    <div class="invalid-feedback">
+                      You must agree to the privacy policy to subscribe.
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Submit Button -->
+                <div class="col-12 text-center">
+                  <button class="btn btn-primary btn-lg newsletter-submit" type="submit">
+                    <span class="btn-text">Subscribe to Newsletter</span>
+                    <span class="btn-loading d-none">
+                      <span class="spinner-border spinner-border-sm me-2" role="status" aria-hidden="true"></span>
+                      Subscribing...
+                    </span>
+                  </button>
+                </div>
+              </div>
+            </form>
+
+            <!-- Success Message (initially hidden) -->
+            <div class="alert alert-success d-none" id="successMessage" role="alert">
+              <h5 class="alert-heading">🎉 Welcome to Intel's Sustainability Community!</h5>
+              <p class="mb-0">
+                Thank you for subscribing! You'll receive your first newsletter soon with the latest updates 
+                on our environmental initiatives and technological innovations.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer class="site-footer">
+    <div class="container">
+      <!-- Main Footer Content -->
+      <div class="row">
+        <!-- Company Info Column -->
+        <div class="col-lg-4 col-md-6 col-12 mb-4">
+          <div class="footer-section">
+            <div class="footer-logo-section">
+              <img src="img/intel-header-logo.svg" alt="Intel Corporation logo - white version for dark footer background" class="footer-logo" />
+              <h5 class="footer-brand">Intel Corporation</h5>
+            </div>
+            <p class="footer-description">
+              Leading the industry in sustainable technology innovation, driving positive environmental 
+              impact through cutting-edge semiconductor solutions and responsible manufacturing practices.
+            </p>
+            <div class="footer-social">
+              <a href="#" class="social-link" title="Follow us on Twitter">🐦</a>
+              <a href="#" class="social-link" title="Connect on LinkedIn">💼</a>
+              <a href="#" class="social-link" title="Like us on Facebook">📘</a>
+              <a href="#" class="social-link" title="Subscribe on YouTube">📺</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quick Links Column -->
+        <div class="col-lg-2 col-md-6 col-12 mb-4">
+          <div class="footer-section">
+            <h6 class="footer-heading">Quick Links</h6>
+            <ul class="footer-links">
+              <li><a href="#products">Products</a></li>
+              <li><a href="#support">Support</a></li>
+              <li><a href="#solutions">Solutions</a></li>
+              <li><a href="#developers">Developers</a></li>
+              <li><a href="#sustainability">Sustainability</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Sustainability Column -->
+        <div class="col-lg-3 col-md-6 col-12 mb-4">
+          <div class="footer-section">
+            <h6 class="footer-heading">Sustainability</h6>
+            <ul class="footer-links">
+              <li><a href="#environmental-impact">Environmental Impact</a></li>
+              <li><a href="#innovation-technology">Innovation & Technology</a></li>
+              <li><a href="#community-partnership">Community & Partnership</a></li>
+              <li><a href="#rise-strategy">RISE Strategy</a></li>
+              <li><a href="#sustainability-reports">Sustainability Reports</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Legal & Contact Column -->
+        <div class="col-lg-3 col-md-6 col-12 mb-4">
+          <div class="footer-section">
+            <h6 class="footer-heading">Legal & Support</h6>
+            <ul class="footer-links">
+              <li><a href="#privacy-policy">Privacy Policy</a></li>
+              <li><a href="#terms-of-use">Terms of Use</a></li>
+              <li><a href="#cookies-policy">Cookies Policy</a></li>
+              <li><a href="#contact">Contact Us</a></li>
+              <li><a href="#accessibility">Accessibility</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer Divider -->
+      <hr class="footer-divider">
+
+      <!-- Bottom Footer -->
+      <div class="row align-items-center">
+        <div class="col-md-8 col-12">
+          <div class="footer-bottom-left">
+            <p class="copyright-text">
+              © 2025 Intel Corporation. All rights reserved. Intel, the Intel logo, and other Intel marks are trademarks of Intel Corporation or its subsidiaries.
+            </p>
+            <div class="footer-certifications">
+              <span class="certification-badge">🌱 Carbon Neutral Certified</span>
+              <span class="certification-badge">♻️ ISO 14001</span>
+              <span class="certification-badge">⚡ 99% Renewable Energy</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 col-12">
+          <div class="footer-bottom-right">
+            <div class="footer-language">
+              <button class="language-selector" title="Change Language">
+                🌐 English
+                <span class="dropdown-arrow">▼</span>
+              </button>
+            </div>
+            <p class="last-updated">
+              Last updated: <time datetime="2025-09-20">September 20, 2025</time>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
   <script>
+    // Dynamic RTL Language Detection
+    class RTLLanguageDetector {
+      constructor() {
+        // List of RTL language codes
+        this.rtlLanguages = [
+          'ar', 'arc', 'dv', 'fa', 'ha', 'he', 'khw', 'ks', 'ku', 
+          'ps', 'ur', 'yi', 'ji', 'iw', 'ji', 'fa-IR', 'ar-SA', 
+          'he-IL', 'ur-PK', 'ar-EG', 'ar-DZ', 'ar-TN', 'ar-MA', 'ar-IQ'
+        ];
+        
+        this.bootstrapLinks = {
+          ltr: {
+            href: 'https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css',
+            integrity: 'sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB'
+          },
+          rtl: {
+            href: 'https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.rtl.min.css',
+            integrity: 'sha384-EPu518WjXaA0heL2cyclCgJX8Zkn2VGjl7UW+XOLnFKaFX1lSNKhR8YlLjDEVhDx'
+          }
+        };
+        
+        this.init();
+      }
+      
+      init() {
+        // Initial check
+        this.detectAndApplyRTL();
+        
+        // Watch for language changes (Google Translate, browser changes, etc.)
+        this.observeLanguageChanges();
+        
+        // Listen for manual language switches
+        document.addEventListener('languagechange', () => this.detectAndApplyRTL());
+      }
+      
+      detectAndApplyRTL() {
+        const currentLang = this.getCurrentLanguage();
+        const isRTL = this.isRTLLanguage(currentLang);
+        
+        console.log(`Detected language: ${currentLang}, RTL: ${isRTL}`);
+        
+        this.applyDirection(isRTL);
+        this.switchBootstrapCSS(isRTL);
+      }
+      
+      getCurrentLanguage() {
+        // Check multiple sources for current language
+        const htmlLang = document.documentElement.lang;
+        const translateLang = this.detectGoogleTranslateLanguage();
+        const browserLang = navigator.language || navigator.userLanguage;
+        
+        // Priority: Google Translate > HTML lang > Browser language
+        return translateLang || htmlLang || browserLang.split('-')[0];
+      }
+      
+      detectGoogleTranslateLanguage() {
+        // Try to detect Google Translate language changes
+        try {
+          // Method 1: Check for Google Translate elements
+          const gtCombo = document.querySelector('.goog-te-combo');
+          if (gtCombo && gtCombo.value && gtCombo.value !== 'select') {
+            return gtCombo.value;
+          }
+          
+          // Method 2: Check document lang changes by Google Translate
+          const currentLang = document.documentElement.lang;
+          if (currentLang && currentLang !== 'en') {
+            return currentLang;
+          }
+          
+          // Method 3: Check for translated content indicators
+          const translatedElements = document.querySelectorAll('[lang]:not([lang="en"])');
+          if (translatedElements.length > 0) {
+            return translatedElements[0].getAttribute('lang');
+          }
+        } catch (error) {
+          console.log('Error detecting translation:', error);
+        }
+        
+        return null;
+      }
+      
+      isRTLLanguage(langCode) {
+        if (!langCode) return false;
+        
+        // Normalize language code (handle cases like 'ar-SA' -> 'ar')
+        const baseLang = langCode.toLowerCase().split('-')[0];
+        const fullLang = langCode.toLowerCase();
+        
+        return this.rtlLanguages.includes(baseLang) || this.rtlLanguages.includes(fullLang);
+      }
+      
+      applyDirection(isRTL) {
+        const html = document.documentElement;
+        const body = document.body;
+        
+        if (isRTL) {
+          html.setAttribute('dir', 'rtl');
+          body.classList.add('rtl');
+          body.classList.remove('ltr');
+        } else {
+          html.setAttribute('dir', 'ltr');
+          body.classList.add('ltr');
+          body.classList.remove('rtl');
+        }
+      }
+      
+      switchBootstrapCSS(isRTL) {
+        const bootstrapLink = document.getElementById('bootstrap-css');
+        if (!bootstrapLink) return;
+        
+        const targetCSS = isRTL ? this.bootstrapLinks.rtl : this.bootstrapLinks.ltr;
+        
+        // Only switch if different
+        if (bootstrapLink.href !== targetCSS.href) {
+          bootstrapLink.href = targetCSS.href;
+          bootstrapLink.integrity = targetCSS.integrity;
+        }
+      }
+      
+      observeLanguageChanges() {
+        // Use MutationObserver to watch for language changes
+        const observer = new MutationObserver((mutations) => {
+          let shouldCheck = false;
+          
+          mutations.forEach((mutation) => {
+            // Check for lang attribute changes
+            if (mutation.type === 'attributes' && mutation.attributeName === 'lang') {
+              shouldCheck = true;
+            }
+            
+            // Check for Google Translate widget changes
+            if (mutation.type === 'childList') {
+              const hasTranslateElements = Array.from(mutation.addedNodes).some(node => 
+                node.nodeType === 1 && (
+                  node.classList?.contains('goog-te-combo') ||
+                  node.querySelector?.('.goog-te-combo')
+                )
+              );
+              if (hasTranslateElements) shouldCheck = true;
+            }
+          });
+          
+          if (shouldCheck) {
+            // Delay to allow translation to complete
+            setTimeout(() => this.detectAndApplyRTL(), 500);
+          }
+        });
+        
+        // Observe the entire document for changes
+        observer.observe(document, {
+          childList: true,
+          subtree: true,
+          attributes: true,
+          attributeFilter: ['lang', 'dir']
+        });
+        
+        // Also observe HTML element specifically
+        observer.observe(document.documentElement, {
+          attributes: true,
+          attributeFilter: ['lang', 'dir']
+        });
+      }
+    }
+    
+    // Initialize RTL detector when DOM is ready
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', () => new RTLLanguageDetector());
+    } else {
+      new RTLLanguageDetector();
+    }
+
+    // Newsletter Form Functionality
+    const newsletterForm = document.getElementById('newsletterForm');
+    const submitButton = document.querySelector('.newsletter-submit');
+    const btnText = document.querySelector('.btn-text');
+    const btnLoading = document.querySelector('.btn-loading');
+    const successMessage = document.getElementById('successMessage');
+
+    if (newsletterForm) {
+      newsletterForm.addEventListener('submit', function(e) {
+        e.preventDefault();
+        
+        // Clear previous validation states
+        clearValidationStates();
+        
+        // Validate form
+        if (validateForm()) {
+          submitForm();
+        }
+      });
+    }
+
+    function validateForm() {
+      let isValid = true;
+      const requiredFields = ['firstName', 'lastName', 'email', 'frequency', 'privacy'];
+      
+      requiredFields.forEach(fieldName => {
+        const field = document.getElementById(fieldName);
+        if (!field) return;
+        
+        let fieldValid = false;
+        
+        if (fieldName === 'email') {
+          const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+          fieldValid = emailRegex.test(field.value.trim());
+        } else if (fieldName === 'privacy') {
+          fieldValid = field.checked;
+        } else {
+          fieldValid = field.value.trim() !== '';
+        }
+        
+        if (fieldValid) {
+          field.classList.remove('is-invalid');
+          field.classList.add('is-valid');
+        } else {
+          field.classList.remove('is-valid');
+          field.classList.add('is-invalid');
+          isValid = false;
+        }
+      });
+      
+      return isValid;
+    }
+
+    function clearValidationStates() {
+      const formControls = newsletterForm.querySelectorAll('.form-control, .form-select, .form-check-input');
+      formControls.forEach(control => {
+        control.classList.remove('is-valid', 'is-invalid');
+      });
+    }
+
+    function submitForm() {
+      // Show loading state
+      btnText.classList.add('d-none');
+      btnLoading.classList.remove('d-none');
+      submitButton.disabled = true;
+      
+      // Simulate API call (replace with actual submission)
+      setTimeout(() => {
+        // Hide loading state
+        btnText.classList.remove('d-none');
+        btnLoading.classList.add('d-none');
+        submitButton.disabled = false;
+        
+        // Hide form and show success message
+        newsletterForm.classList.add('d-none');
+        successMessage.classList.remove('d-none');
+        
+        // Scroll to success message
+        successMessage.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        
+        // Optional: Reset form after success
+        // newsletterForm.reset();
+        // clearValidationStates();
+      }, 2000); // 2 second delay to simulate processing
+    }
+
+    // Real-time email validation
+    const emailField = document.getElementById('email');
+    if (emailField) {
+      emailField.addEventListener('blur', function() {
+        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        if (this.value.trim() !== '') {
+          if (emailRegex.test(this.value.trim())) {
+            this.classList.remove('is-invalid');
+            this.classList.add('is-valid');
+          } else {
+            this.classList.remove('is-valid');
+            this.classList.add('is-invalid');
+          }
+        }
+      });
+    }
+
     // Mobile hamburger menu functionality
     const hamburgerMenu = document.getElementById('hamburgerMenu');
     const mobileMenuOverlay = document.getElementById('mobileMenuOverlay');

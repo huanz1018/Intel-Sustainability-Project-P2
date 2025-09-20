@@ -269,6 +269,68 @@ body {
   object-fit: cover;
   border-radius: 8px;
   margin-bottom: 12px;
+  border: 2px solid transparent;
+  transition: border-color 0.3s ease;
+}
+
+/* High contrast mode support for images */
+@media (prefers-contrast: high) {
+  .card-img {
+    border: 2px solid currentColor;
+    filter: contrast(1.5);
+  }
+  
+  .nav-logo,
+  .footer-logo {
+    filter: contrast(2) brightness(1.2);
+  }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  .card-img,
+  .nav-logo,
+  .footer-logo {
+    transition: none;
+  }
+  
+  .timeline-card .card-front,
+  .timeline-card .card-back {
+    transition: none;
+  }
+}
+
+/* Focus states for accessibility */
+.card-img:focus,
+.nav-logo:focus,
+.footer-logo:focus {
+  outline: 3px solid #0071c5;
+  outline-offset: 2px;
+}
+
+/* Timeline card header text styling - make headers smaller */
+.timeline-card h2 {
+  font-size: 1.2em; /* Smaller year text */
+  font-weight: 600;
+  margin: 8px 0 4px 0;
+  color: #0071c5;
+  font-family: 'Noto Sans', Arial, sans-serif;
+}
+
+.timeline-card h3 {
+  font-size: 1em; /* Smaller title text */
+  font-weight: 500;
+  margin: 4px 0 8px 0;
+  color: #333;
+  font-family: 'Noto Sans', Arial, sans-serif;
+}
+
+.timeline-card p {
+  font-size: 0.85em; /* Smaller paragraph text */
+  line-height: 1.4;
+  margin: 8px 0;
+  color: #555;
+  font-family: 'Noto Sans', Arial, sans-serif;
 }
 
 /* Center the timeline instruction text */
@@ -650,4 +712,881 @@ body {
 
 .mobile-nav-link:last-child {
   border-bottom: none;
+}
+
+/* Three-Column Sustainability Pillars Section */
+.sustainability-pillars {
+  padding: 60px 0;
+  background-color: #f8f9fa;
+  font-family: "Raleway", Arial, sans-serif;
+  text-align: center;
+}
+
+.sustainability-pillars .container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Section Header */
+.section-title {
+  font-size: 2.5rem;
+  font-weight: 600;
+  color: #0071c5;
+  margin-bottom: 0.5rem;
+  font-family: "Raleway", Arial, sans-serif;
+  text-align: center;
+  width: 100%;
+  display: block;
+}
+
+.section-subtitle {
+  font-size: 1.2rem;
+  color: #666;
+  font-weight: 400;
+  margin-bottom: 2rem;
+  margin-top: 0.5rem;
+  font-family: "Raleway", Arial, sans-serif;
+  text-align: center;
+  width: 100%;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  display: block;
+}
+
+/* Custom spacing for header section */
+.sustainability-pillars .mb-6 {
+  margin-bottom: 4rem !important;
+}
+
+/* Three Pillars Always in One Row - Centered */
+.sustainability-pillars .row {
+  margin: 0; /* Remove default row margins */
+}
+
+.sustainability-pillars .row.gx-2 {
+  --bs-gutter-x: 1.5rem; /* More padding between columns */
+}
+
+.sustainability-pillars [class*="col-"] {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 1rem;
+  padding-left: 0.75rem;
+  padding-right: 0.75rem;
+}
+
+/* Pillar Cards */
+.pillar-card {
+  background: white;
+  border-radius: 8px;
+  padding: 1.2rem;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border: 2px solid transparent;
+  transition: all 0.3s ease;
+  height: 100%;
+  max-width: 100%;
+  width: 100%;
+  font-family: "Raleway", Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.pillar-card:hover {
+  border-color: #0071c5;
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 113, 197, 0.15);
+}
+
+/* Icon Styling */
+.pillar-icon {
+  width: 60px;
+  height: 60px;
+  background-color: rgba(0, 113, 197, 0.1);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1rem;
+  transition: background-color 0.3s ease;
+}
+
+.pillar-card:hover .pillar-icon {
+  background-color: rgba(0, 113, 197, 0.2);
+}
+
+.icon-placeholder {
+  font-size: 1.5rem;
+}
+
+/* Card Text */
+.pillar-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 0.8rem;
+  font-family: "Raleway", Arial, sans-serif;
+}
+
+.pillar-description {
+  font-size: 0.9rem;
+  color: #666;
+  line-height: 1.5;
+  margin-bottom: 1rem;
+  font-family: "Raleway", Arial, sans-serif;
+  font-weight: 400;
+}
+
+/* Card Content Container */
+.pillar-card-content {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Feature List */
+.pillar-features {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.5rem 0;
+  text-align: left;
+  flex-grow: 1;
+}
+
+.pillar-features li {
+  color: #0071c5;
+  font-weight: 500;
+  margin-bottom: 0.3rem;
+  font-size: 0.85rem;
+  font-family: "Raleway", Arial, sans-serif;
+}
+
+/* Learn More Buttons */
+.pillar-learn-more {
+  display: inline-block;
+  background: transparent;
+  color: #0071c5;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.75rem;
+  margin-top: auto;
+  padding: 0.4rem 0.8rem;
+  border-radius: 4px;
+  border: 2px solid #0071c5;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: "Raleway", Arial, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+  min-width: 90px;
+}
+
+.pillar-learn-more:hover {
+  color: white;
+  text-decoration: none;
+  background-color: #0071c5;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 8px rgba(0, 113, 197, 0.3);
+}
+
+.pillar-learn-more:focus {
+  outline: 2px solid #0071c5;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+.pillar-learn-more:active {
+  transform: translateY(0);
+  background-color: #005fa3;
+  border-color: #005fa3;
+}
+
+/* Call to Action Button */
+.cta-button {
+  background-color: #0071c5;
+  color: white;
+  padding: 1rem 2.5rem;
+  border: none;
+  border-radius: 6px;
+  font-size: 1.1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-family: "Raleway", Arial, sans-serif;
+}
+
+.cta-button:hover {
+  background-color: #005fa3;
+}
+
+/* Responsive Design - Always Three Columns in One Row */
+@media (max-width: 1199.98px) {
+  .section-title {
+    font-size: 2rem;
+  }
+  
+  .pillar-card {
+    padding: 1rem;
+  }
+  
+  .pillar-title {
+    font-size: 1.1rem;
+  }
+  
+  .pillar-description {
+    font-size: 0.85rem;
+  }
+}
+
+@media (max-width: 991.98px) {
+  .pillar-card {
+    padding: 0.9rem;
+  }
+  
+  .pillar-title {
+    font-size: 1rem;
+  }
+  
+  .pillar-description {
+    font-size: 0.8rem;
+    line-height: 1.4;
+  }
+  
+  .pillar-features li {
+    font-size: 0.75rem;
+  }
+  
+  .pillar-learn-more {
+    font-size: 0.7rem;
+    padding: 0.35rem 0.7rem;
+    min-width: 80px;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .sustainability-pillars {
+    padding: 40px 0;
+  }
+  
+  .sustainability-pillars .mb-6 {
+    margin-bottom: 3rem !important;
+  }
+  
+  .section-title {
+    font-size: 1.8rem;
+    margin-bottom: 0.3rem;
+  }
+  
+  .section-subtitle {
+    font-size: 1rem;
+    padding: 0 1rem;
+    margin-bottom: 1.5rem;
+    margin-top: 0.5rem;
+    width: 100%;
+    text-align: center;
+  }
+  
+  .sustainability-pillars .row.gx-2 {
+    --bs-gutter-x: 1rem; /* Reduce padding on mobile */
+  }
+  
+  .pillar-card {
+    padding: 0.8rem;
+  }
+  
+  .pillar-title {
+    font-size: 0.95rem;
+  }
+  
+  .pillar-description {
+    font-size: 0.75rem;
+    line-height: 1.3;
+  }
+  
+  .pillar-features li {
+    font-size: 0.7rem;
+    margin-bottom: 0.2rem;
+  }
+  
+  .pillar-learn-more {
+    font-size: 0.65rem;
+    padding: 0.3rem 0.6rem;
+    min-width: 70px;
+  }
+  
+  .pillar-icon {
+    width: 45px;
+    height: 45px;
+  }
+  
+  .icon-placeholder {
+    font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .sustainability-pillars .mb-6 {
+    margin-bottom: 2.5rem !important;
+  }
+  
+  .section-title {
+    font-size: 1.6rem;
+    margin-bottom: 0.2rem;
+  }
+  
+  .section-subtitle {
+    font-size: 0.95rem;
+    padding: 0 0.5rem;
+    margin-bottom: 1.2rem;
+    margin-top: 0.4rem;
+    width: 100%;
+    text-align: center;
+  }
+  
+  .sustainability-pillars .row.gx-2 {
+    --bs-gutter-x: 0.5rem; /* Minimal padding on very small screens */
+  }
+  
+  .pillar-card {
+    padding: 0.7rem;
+  }
+  
+  .pillar-title {
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .pillar-description {
+    font-size: 0.7rem;
+    margin-bottom: 0.7rem;
+  }
+  
+  .pillar-features {
+    margin-bottom: 1rem;
+  }
+  
+  .pillar-learn-more {
+    font-size: 0.65rem;
+    padding: 0.3rem 0.6rem;
+    min-width: 70px;
+  }
+  
+  .pillar-icon {
+    width: 40px;
+    height: 40px;
+    margin-bottom: 0.7rem;
+  }
+  
+  .icon-placeholder {
+    font-size: 1rem;
+  }
+}
+
+/* RTL Support */
+.rtl .pillar-features {
+  text-align: right;
+}
+
+.rtl .pillar-card {
+  text-align: right;
+}
+
+.rtl .pillar-icon {
+  margin: 0 auto 1.5rem;
+}
+
+/* Newsletter Subscription Form Section */
+.newsletter-section {
+  padding: 80px 0;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  font-family: "Raleway", Arial, sans-serif;
+}
+
+.newsletter-form-card {
+  background: white;
+  border-radius: 12px;
+  padding: 3rem;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  border: 1px solid rgba(0, 113, 197, 0.1);
+}
+
+/* Form Header */
+.newsletter-title {
+  font-size: 2.2rem;
+  font-weight: 600;
+  color: #0071c5;
+  margin-bottom: 1rem;
+  font-family: "Raleway", Arial, sans-serif;
+}
+
+.newsletter-subtitle {
+  font-size: 1.1rem;
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 0;
+  font-family: "Raleway", Arial, sans-serif;
+}
+
+/* Form Styling */
+.newsletter-form .form-label {
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 0.5rem;
+  font-size: 0.95rem;
+  font-family: "Raleway", Arial, sans-serif;
+}
+
+.newsletter-form .form-control,
+.newsletter-form .form-select {
+  border: 2px solid #e9ecef;
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  font-family: "Raleway", Arial, sans-serif;
+}
+
+.newsletter-form .form-control:focus,
+.newsletter-form .form-select:focus {
+  border-color: #0071c5;
+  box-shadow: 0 0 0 0.2rem rgba(0, 113, 197, 0.15);
+}
+
+.newsletter-form .form-control.is-invalid,
+.newsletter-form .form-select.is-invalid {
+  border-color: #dc3545;
+}
+
+.newsletter-form .form-control.is-valid,
+.newsletter-form .form-select.is-valid {
+  border-color: #28a745;
+}
+
+/* Interest Checkboxes */
+.interest-checkboxes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 0.5rem;
+}
+
+.newsletter-form .form-check-input {
+  width: 1.2em;
+  height: 1.2em;
+  border: 2px solid #0071c5;
+  border-radius: 4px;
+}
+
+.newsletter-form .form-check-input:checked {
+  background-color: #0071c5;
+  border-color: #0071c5;
+}
+
+.newsletter-form .form-check-input:focus {
+  box-shadow: 0 0 0 0.2rem rgba(0, 113, 197, 0.25);
+}
+
+.newsletter-form .form-check-label {
+  font-size: 0.95rem;
+  color: #555;
+  font-weight: 500;
+  margin-left: 0.5rem;
+  font-family: "Raleway", Arial, sans-serif;
+}
+
+/* Privacy Policy Link */
+.newsletter-form .text-primary {
+  color: #0071c5 !important;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.newsletter-form .text-primary:hover {
+  text-decoration: underline;
+  color: #005fa3 !important;
+}
+
+/* Submit Button */
+.newsletter-submit {
+  background-color: #0071c5;
+  border: none;
+  border-radius: 8px;
+  padding: 1rem 3rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  font-family: "Raleway", Arial, sans-serif;
+  transition: all 0.3s ease;
+  min-width: 250px;
+}
+
+.newsletter-submit:hover {
+  background-color: #005fa3;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 113, 197, 0.3);
+}
+
+.newsletter-submit:active {
+  transform: translateY(0);
+}
+
+/* Success Message */
+.newsletter-section .alert-success {
+  border: none;
+  border-radius: 8px;
+  background-color: rgba(40, 167, 69, 0.1);
+  border-left: 4px solid #28a745;
+  color: #155724;
+  font-family: "Raleway", Arial, sans-serif;
+}
+
+.newsletter-section .alert-success .alert-heading {
+  color: #28a745;
+  font-weight: 600;
+}
+
+/* Responsive Design */
+@media (max-width: 767.98px) {
+  .newsletter-section {
+    padding: 60px 0;
+  }
+  
+  .newsletter-form-card {
+    padding: 2rem 1.5rem;
+    margin: 0 1rem;
+  }
+  
+  .newsletter-title {
+    font-size: 1.8rem;
+  }
+  
+  .newsletter-subtitle {
+    font-size: 1rem;
+  }
+  
+  .interest-checkboxes {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  
+  .newsletter-submit {
+    width: 100%;
+    min-width: auto;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .newsletter-form-card {
+    margin: 0 0.5rem;
+    padding: 1.5rem 1rem;
+  }
+  
+  .newsletter-title {
+    font-size: 1.5rem;
+  }
+  
+  .interest-checkboxes .form-check {
+    margin-bottom: 0.5rem;
+  }
+}
+
+/* RTL Support for Newsletter Form */
+.rtl .newsletter-form-card {
+  text-align: right;
+}
+
+.rtl .newsletter-form .form-check-label {
+  margin-right: 0.5rem;
+  margin-left: 0;
+}
+
+.rtl .interest-checkboxes {
+  justify-content: flex-end;
+}
+
+/* Site Footer */
+.site-footer {
+  background: linear-gradient(135deg, #333 0%, #2c2c2c 100%);
+  color: #f8f9fa;
+  padding: 60px 0 20px 0;
+  font-family: "Raleway", Arial, sans-serif;
+  margin-top: 40px;
+}
+
+/* Footer Sections */
+.footer-section {
+  height: 100%;
+}
+
+/* Footer Logo Section */
+.footer-logo-section {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+}
+
+.footer-logo {
+  width: 40px;
+  height: auto;
+  margin-bottom: 0.5rem;
+  filter: brightness(0) invert(1); /* Make logo white */
+}
+
+.footer-brand {
+  color: #fff;
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin: 0;
+  font-family: "Raleway", Arial, sans-serif;
+}
+
+.footer-description {
+  color: #ccc;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+  font-family: "Raleway", Arial, sans-serif;
+}
+
+/* Social Links */
+.footer-social {
+  display: flex;
+  gap: 1rem;
+}
+
+.social-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  background-color: rgba(0, 113, 197, 0.2);
+  border-radius: 50%;
+  text-decoration: none;
+  font-size: 1.2rem;
+  transition: all 0.3s ease;
+}
+
+.social-link:hover {
+  background-color: #0071c5;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 113, 197, 0.3);
+}
+
+/* Footer Headings */
+.footer-heading {
+  color: #0071c5;
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 1.2rem;
+  font-family: "Raleway", Arial, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Footer Links */
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li {
+  margin-bottom: 0.7rem;
+}
+
+.footer-links a {
+  color: #ccc;
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: color 0.3s ease;
+  font-family: "Raleway", Arial, sans-serif;
+}
+
+.footer-links a:hover {
+  color: #0071c5;
+  text-decoration: none;
+}
+
+/* Footer Divider */
+.footer-divider {
+  border: none;
+  height: 1px;
+  background: linear-gradient(90deg, transparent 0%, #555 50%, transparent 100%);
+  margin: 40px 0 30px 0;
+}
+
+/* Bottom Footer */
+.footer-bottom-left,
+.footer-bottom-right {
+  display: flex;
+  flex-direction: column;
+}
+
+.copyright-text {
+  color: #aaa;
+  font-size: 0.85rem;
+  margin-bottom: 1rem;
+  line-height: 1.4;
+  font-family: "Raleway", Arial, sans-serif;
+}
+
+/* Certification Badges */
+.footer-certifications {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.certification-badge {
+  background-color: rgba(40, 167, 69, 0.2);
+  color: #28a745;
+  padding: 0.3rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  border: 1px solid rgba(40, 167, 69, 0.3);
+  font-family: "Raleway", Arial, sans-serif;
+}
+
+/* Language Selector */
+.footer-bottom-right {
+  align-items: flex-end;
+  text-align: right;
+}
+
+.language-selector {
+  background: rgba(0, 113, 197, 0.2);
+  border: 1px solid rgba(0, 113, 197, 0.4);
+  color: #0071c5;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-bottom: 1rem;
+  font-family: "Raleway", Arial, sans-serif;
+}
+
+.language-selector:hover {
+  background-color: rgba(0, 113, 197, 0.3);
+  border-color: #0071c5;
+}
+
+.dropdown-arrow {
+  margin-left: 0.5rem;
+  font-size: 0.7rem;
+}
+
+.last-updated {
+  color: #888;
+  font-size: 0.8rem;
+  margin: 0;
+  font-family: "Raleway", Arial, sans-serif;
+}
+
+/* Responsive Footer Design */
+@media (max-width: 767.98px) {
+  .site-footer {
+    padding: 40px 0 15px 0;
+  }
+  
+  .footer-logo-section {
+    align-items: center;
+    text-align: center;
+    margin-bottom: 1.5rem;
+  }
+  
+  .footer-description {
+    text-align: center;
+  }
+  
+  .footer-social {
+    justify-content: center;
+    margin-bottom: 2rem;
+  }
+  
+  .footer-section {
+    text-align: center;
+    margin-bottom: 2rem;
+  }
+  
+  .footer-links {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .footer-bottom-left,
+  .footer-bottom-right {
+    text-align: center;
+    align-items: center;
+  }
+  
+  .footer-certifications {
+    justify-content: center;
+    margin-bottom: 1.5rem;
+  }
+  
+  .copyright-text {
+    text-align: center;
+    margin-bottom: 1.5rem;
+  }
+  
+  .footer-bottom-right {
+    margin-top: 1rem;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .footer-certifications {
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+  }
+  
+  .certification-badge {
+    display: inline-block;
+  }
+  
+  .footer-social {
+    gap: 0.8rem;
+  }
+  
+  .social-link {
+    width: 38px;
+    height: 38px;
+    font-size: 1rem;
+  }
+}
+
+/* RTL Support for Footer */
+.rtl .footer-logo-section {
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.rtl .footer-logo {
+  margin-bottom: 0.5rem;
+}
+
+.rtl .footer-links {
+  text-align: right;
+}
+
+.rtl .footer-bottom-right {
+  text-align: left;
+  align-items: flex-start;
+}
+
+.rtl .footer-certifications {
+  justify-content: flex-end;
+}
+
+.rtl .dropdown-arrow {
+  margin-left: 0;
+  margin-right: 0.5rem;
 }
